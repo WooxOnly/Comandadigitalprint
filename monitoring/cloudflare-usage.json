@@ -1,31 +1,31 @@
 {
-  "checkedAt": "2026-12-07T02:48:24.770Z",
+  "checkedAt": "2026-12-08T02:28:47.104Z",
   "ok": true,
   "missingMetrics": [],
   "baseMonthlyUSD": 5,
   "hardSpendingCap": false,
-  "windowStart": "2026-11-06T02:48:24.770Z",
-  "windowEnd": "2026-12-07T02:48:24.770Z",
+  "windowStart": "2026-11-07T02:28:47.104Z",
+  "windowEnd": "2026-12-08T02:28:47.104Z",
   "basis": "rolling-31-days-conservative",
   "billingCycleVerified": false,
   "note": "Estimativa conservadora dos últimos 31 dias, não uma fatura. A credencial não possui leitura de assinaturas; não assumir renovação no primeiro dia do mês. Métricas podem ter atraso. Alertas não bloqueiam cobrança.",
   "metrics": {
     "requests": {
-      "value": 8940,
+      "value": 8860,
       "included": 10000000,
-      "percent": 0.08940000000000001,
+      "percent": 0.0886,
       "band": 0
     },
     "cpuMs": {
-      "value": 14167.29,
+      "value": 13839.6,
       "included": 30000000,
-      "percent": 0.047224300000000004,
+      "percent": 0.046132000000000006,
       "band": 0
     },
     "rowsRead": {
-      "value": 8962,
+      "value": 8460,
       "included": 25000000000,
-      "percent": 0.000035848,
+      "percent": 0.00003384,
       "band": 0
     },
     "rowsWritten": {
